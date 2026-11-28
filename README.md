@@ -17,7 +17,7 @@ Projects will be added here as I progress.
 
 ## Progress
 - Create my GitHub repository
-- Set up my README
+-Set up my README
 -Start learning Python
 - Build my first project
 -Analyze my first dataset
